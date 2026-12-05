@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+dev.log
+build.log
+install.log
+AGENTS.md
+*.log
+.env
+.env.*
+!.env.example
+next-env.d.ts
+.DS_Store
