@@ -1,4 +1,5 @@
 import Logo from '@/components/Logo';
+import ThemeToggle from '@/components/ThemeToggle';
 import RefineryScene from '@/components/RefineryScene';
 import ProductCatalogue from '@/components/ProductCatalogue';
 import EnquiryForm from '@/components/EnquiryForm';
@@ -44,6 +45,7 @@ function Header() {
         <a href="#contact" className="btn btn-flare nav-cta">
           Request a quote
         </a>
+        <ThemeToggle />
         <details className="menu">
           <summary>Menu</summary>
           <div className="menu-panel">

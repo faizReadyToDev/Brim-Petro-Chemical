@@ -22,11 +22,17 @@ export const metadata = {
     'Brim Petro Chemical supplies base oils, solvents, polymers, glycols and industrial chemicals to manufacturers, with specification-led sourcing, full documentation and managed logistics.',
 };
 
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0f3b44' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0a0a0a' };
+
+// Applies the saved theme before the page paints, so there is no flash.
+const themeScript = `try{var t=localStorage.getItem('brim-theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}`;
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${display.variable} ${body.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );
