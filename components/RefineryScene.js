@@ -59,9 +59,9 @@ export default function RefineryScene() {
     >
       <defs>
         <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#0f3b44" stopOpacity="0" />
-          <stop offset=".55" stopColor="#164d57" stopOpacity=".7" />
-          <stop offset="1" stopColor="#2a6168" />
+          <stop offset="0" stopColor="#0a0a0a" stopOpacity="0" />
+          <stop offset=".55" stopColor="#151515" stopOpacity=".7" />
+          <stop offset="1" stopColor="#2b2b2b" />
         </linearGradient>
         <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#e9a75f" stopOpacity="0" />
@@ -89,7 +89,7 @@ export default function RefineryScene() {
         <radialGradient id="flame" cx=".5" cy=".8" r=".7">
           <stop offset="0" stopColor="#fff6d8" />
           <stop offset=".4" stopColor="#ffb347" />
-          <stop offset="1" stopColor="#e0482b" />
+          <stop offset="1" stopColor="#e80808" />
         </radialGradient>
         <radialGradient id="glow" cx=".5" cy=".5" r=".5">
           <stop offset="0" stopColor="#ff9a4a" stopOpacity=".5" />
@@ -101,8 +101,8 @@ export default function RefineryScene() {
           <stop offset="1" stopColor="#ffd58a" stopOpacity="0" />
         </radialGradient>
         <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#0d3440" />
-          <stop offset="1" stopColor="#071f26" />
+          <stop offset="0" stopColor="#121212" />
+          <stop offset="1" stopColor="#070707" />
         </linearGradient>
         <linearGradient id="streak" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#ffb347" stopOpacity=".55" />
@@ -124,7 +124,7 @@ export default function RefineryScene() {
       <circle cx="1190" cy="128" r="124" fill="url(#glow)" />
 
       {/* distant plant on the horizon */}
-      <g fill="#1a525c">
+      <g fill="#1f1f1f">
         {far.map((f, i) => (
           <rect key={i} x={f.x} y={300 - f.h} width={f.w} height={f.h + 20} />
         ))}
@@ -138,7 +138,7 @@ export default function RefineryScene() {
       </g>
 
       {/* distant ridge */}
-      <path d="M0 330 L120 300 L260 318 L420 288 L560 312 L720 286 L880 310 L1040 292 L1240 316 L1240 440 L0 440Z" fill="#17505a" />
+      <path d="M0 330 L120 300 L260 318 L420 288 L560 312 L720 286 L880 310 L1040 292 L1240 316 L1240 440 L0 440Z" fill="#1c1c1c" />
 
       {/* flare stack */}
       <rect x="1183" y="104" width="14" height={ground - 104} fill="url(#steelDark)" />
@@ -191,7 +191,7 @@ export default function RefineryScene() {
             })}
             <rect x={c.x + c.w / 2 - 1.5} y={ground - c.h - 18} width="3" height="18" fill="#9fb4c3" />
             <circle cx={c.x + c.w / 2} cy={ground - c.h - 20} r="7" fill="url(#lamp)" />
-            <circle cx={c.x + c.w / 2} cy={ground - c.h - 20} r="2" fill="#e0482b" />
+            <circle cx={c.x + c.w / 2} cy={ground - c.h - 20} r="2" fill="#e80808" />
           </g>
         );
       })}
@@ -221,7 +221,7 @@ export default function RefineryScene() {
           />
           <circle cx={s.cx} cy={ground - s.r - 14} r={s.r} fill="url(#sphere)" />
           <circle cx={s.cx} cy={ground - s.r - 14} r={s.r} fill="url(#warmEdge)" />
-          <ellipse cx={s.cx} cy={ground - 14} rx={s.r * 0.9} ry="5" fill="#0b2d45" opacity=".35" />
+          <ellipse cx={s.cx} cy={ground - 14} rx={s.r * 0.9} ry="5" fill="#0c0c0c" opacity=".35" />
           <path d={`M${s.cx - s.r} ${ground - s.r - 14} A ${s.r} ${s.r * 0.28} 0 0 0 ${s.cx + s.r} ${ground - s.r - 14}`} fill="none" stroke="#7d95a6" strokeWidth="2" />
           <path d={`M${s.cx} ${ground - 2 * s.r - 14} A ${s.r * 0.32} ${s.r} 0 0 0 ${s.cx} ${ground - 14}`} fill="none" stroke="#7d95a6" strokeWidth="1.2" opacity=".7" />
         </g>
@@ -237,7 +237,7 @@ export default function RefineryScene() {
           ))}
           <path d={`M${t.x + t.w * 0.8} ${ground} L${t.x + t.w * 0.8} ${ground - t.h} `} stroke="#2b4a60" strokeWidth="2" />
           <path d={`M${t.x + t.w * 0.08} ${ground} L${t.x + t.w * 0.55} ${ground - t.h + 2}`} stroke="#2b4a60" strokeWidth="1.5" opacity=".55" />
-          <rect x={t.x + 10} y={ground - t.h * 0.55} width={t.w * 0.34} height="10" fill="#e0482b" />
+          <rect x={t.x + 10} y={ground - t.h * 0.55} width={t.w * 0.34} height="10" fill="#e80808" />
           <circle cx={t.x + t.w * 0.55} cy={ground - t.h - 10} r="6" fill="url(#lamp)" />
           <circle cx={t.x + t.w * 0.55} cy={ground - t.h - 10} r="1.5" fill="#ffe2a6" />
         </g>
@@ -257,7 +257,7 @@ export default function RefineryScene() {
         ))}
       </g>
       <rect x="1184" y={ground + 3} width="12" height="54" fill="url(#streak)" />
-      <g stroke="#0d3440" strokeWidth="2">
+      <g stroke="#121212" strokeWidth="2">
         {[392, 402, 414, 428].map((y) => (
           <line key={y} x1="0" x2="1240" y1={y} y2={y} />
         ))}

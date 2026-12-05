@@ -15,7 +15,7 @@ Follow these whenever you touch this site. They keep new work consistent with wh
 - **No invented claims.** No fake certifications, years in business, client logos, testimonials or volumes.
 
 ## Visual system
-- Colours: deep teal `#0f3b44` (bands, header, footer), deeper teal `#0a2a31`, warm paper `#f3eee4` and white grounds, ink `#0f1d29`, steel `#9fb4c3`, copper `#b8521c` only for primary actions and required markers.
+- Colours: take them from the official logos. Black `#0a0a0a` and charcoal `#141414` for dark bands, header and footer; logo red `#e80808` for accents and rules, deeper red `#b80d12` for buttons; neutral paper `#f2f2f1` and white for light grounds; ink `#0f1d29`; steel grey `#a8a8a8`. The official logo files in `public/brand/` are used as supplied: black-background artwork on dark sections with `mix-blend-mode: screen`, white-background artwork on light sections with `multiply`.
 - Type: Fraunces (headings) and IBM Plex Sans (body) via `next/font`. Headings weight 600, h3 600. Body 16 to 17px. Sentence case everywhere; no all-caps eyebrow labels.
 - Sections alternate `band-white`, `band-stone` and `band-petrol`. Content width is `.wrap` (max 1240px).
 - Structure is ruled lines and tables, not floating cards with shadows. Border radius stays at 4px.

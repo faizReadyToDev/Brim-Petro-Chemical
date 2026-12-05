@@ -131,13 +131,10 @@ function Statement() {
           “
         </span>
         <blockquote>
+          <img className="seal" src="brand/brim-badge-original.jpeg" width="1254" height="1254" alt="" aria-hidden="true" />
           <p>A specification is a promise. We read it before we quote, and we check the documents before anything ships.</p>
           <footer>The principle behind every {company.name} offer</footer>
         </blockquote>
-        <svg className="statement-mark" viewBox="0 0 34 34" aria-hidden="true">
-          <path d="M17 3 C11 11 7 16 7 21 a10 10 0 0 0 20 0 C27 16 23 11 17 3Z" />
-          <path d="M3 21 H31" />
-        </svg>
       </div>
     </section>
   );
@@ -162,6 +159,9 @@ function About() {
           </p>
         </div>
         <aside className="profile" aria-label="Company profile">
+          <div className="profile-logo">
+            <Logo />
+          </div>
           <h3>Company profile</h3>
           <dl>
             <div>
